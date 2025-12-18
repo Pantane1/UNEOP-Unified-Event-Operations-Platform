@@ -1,0 +1,7 @@
+{
+  "name": "UNEOP: Unified Event Operations Platform",
+  "description": "An enterprise-grade platform for event organizers to plan, manage, sell tickets, and analyze events. Includes attendee dashboards, staff management, and AI-powered event planning assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
